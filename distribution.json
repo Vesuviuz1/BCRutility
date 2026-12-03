@@ -7,7 +7,7 @@
       "name": "Black Clover Republic (1.21.1)",
       "description": "Black Clover Republic Official Server",
       "icon": "https://raw.githubusercontent.com/Vesuviuz1/BCRutility/main/servers/BlackCloverRepublic-1.21.1/server-icon.png",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "address": "play.blackcloverrepublic.net",
       "minecraftVersion": "1.21.1",
       "discord": {
@@ -569,13 +569,13 @@
           ]
         },
         {
-          "id": "generated.forgemod:blackclover:0.4.0@jar",
+          "id": "generated.forgemod:blackclover:0.4.1@jar",
           "name": "Black Clover",
           "type": "ForgeMod",
           "artifact": {
-            "size": 165879461,
-            "url": "https://github.com/Vesuviuz1/BCRutility/releases/download/mods-1.21.1/blackclover-1.21.1-0.4.0.jar",
-            "MD5": "08e8721edfb718bc0407423eb0a71623"
+            "size": 202082233,
+            "url": "https://github.com/Vesuviuz1/BCRutility/releases/download/mods-1.21.1/blackclover-1.21.1-0.4.1.jar",
+            "MD5": "b4c5090d0f3e622160a3acf5f912d93a"
           }
         },
         {
@@ -612,13 +612,13 @@
           }
         },
         {
-          "id": "generated.forgemod:murmur:1.1.0@jar",
+          "id": "generated.forgemod:murmur:2.4.0@jar",
           "name": "Murmur",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1186255,
-            "url": "https://raw.githubusercontent.com/Vesuviuz1/BCRutility/main/servers/BlackCloverRepublic-1.21.1/forgemods/required/murmur-1.1.0.jar",
-            "MD5": "57816983bfb4c05799be26e143f3ffaa"
+            "size": 1801304,
+            "url": "https://raw.githubusercontent.com/Vesuviuz1/BCRutility/main/servers/BlackCloverRepublic-1.21.1/forgemods/required/murmur-2.4.1.jar",
+            "MD5": "b497324897d7fe41f19f8ceb00dec418"
           }
         },
         {
